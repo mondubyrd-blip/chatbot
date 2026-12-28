@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Alchemy to Architecture",
+  "description": "A modular avatar system where visual fidelity evolves with backend completeness.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

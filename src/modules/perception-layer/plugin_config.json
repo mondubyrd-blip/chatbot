@@ -1,0 +1,5 @@
+{
+  "module": "perception-layer",
+  "status": "inactive",
+  "description": "Input Plugins (STT, Vision)"
+}

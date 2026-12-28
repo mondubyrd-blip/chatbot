@@ -1,0 +1,5 @@
+{
+  "module": "expression-layer",
+  "status": "inactive",
+  "description": "Output Plugins (TTS, Lip Sync)"
+}

@@ -1,0 +1,5 @@
+{
+  "module": "core-engine",
+  "status": "active",
+  "description": "The Root LLM (The Brain)"
+}

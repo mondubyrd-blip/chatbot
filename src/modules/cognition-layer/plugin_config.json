@@ -1,0 +1,5 @@
+{
+  "module": "cognition-layer",
+  "status": "inactive",
+  "description": "Logic Plugins (Memory, LLM Manager)"
+}
